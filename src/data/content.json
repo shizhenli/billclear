@@ -1,0 +1,2002 @@
+{
+  "slug": "billclear",
+  "siteId": "G05-billclear",
+  "brandName": "BillClear",
+  "designVariant": "swiss-clean",
+  "tagline": "Clean Client Invoicing & Receivable Tracking",
+  "siteUrl": "https://billclear.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_1uPPY3Lwp0g8A8loBGaGlI",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Client Invoice & Payment Tracker Kit",
+  "productShortName": "Invoice & Payment Tracker",
+  "serviceOnly": false,
+  "niche": "freelancers and small service businesses issuing invoices",
+  "hero": {
+    "eyebrow": "Invoicing and receivables for freelancers",
+    "titleHtml": "Clean invoices, clear due dates — <em>paid without the follow-up fog.</em>",
+    "lead": "BillClear turns project fees, taxes, deposits, fees and revisions into an invoice that protects your rate and a tracker that shows who still owes you.",
+    "primaryCta": "Try the free invoice calculator",
+    "secondaryCta": "Get the $19 tracker kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for freelancers and small studios",
+      "Spreadsheet kit works offline"
+    ],
+    "chip": "Made for project-based service businesses",
+    "badgeLabel": "Sample invoice",
+    "badgeValue": "$3,043",
+    "badgeNote": "40% deposit · 8.25% tax · net 30",
+    "heroAlt": "Invoice template, laptop and payment tracker on a tidy freelance desk"
+  },
+  "seo": {
+    "homeTitle": "Freelance Invoice, Late Fee & Hourly Rate Calculators | BillClear",
+    "homeDescription": "Free invoicing calculators for freelancers: invoice subtotal and tax, net-30 due dates and late fees, effective hourly rate and project deposit splits — plus a $19 offline tracker kit.",
+    "proKitTitle": "BillClear Client Invoice & Payment Tracker Kit — $19 Freelance Invoicing Workbook",
+    "proKitDescription": "Send cleaner invoices and track every payment. Four linked worksheets for invoice builder, due-date and late-fee tracker, effective rate review and project deposits. One-time $19.",
+    "guidesTitle": "Freelance Invoicing, Late Fees & Rate Guides | BillClear",
+    "guidesDescription": "Practical guides for freelancers: freelance invoice math, tax and deposit terms, net-30 due dates, late fees, and calculating your real hourly rate after fees and admin."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to get paid",
+    "title": "From “the client said they would pay” to a ledger that knows.",
+    "lead": "Most freelance cash-flow problems start with a vague invoice and a spreadsheet that only tracks income. BillClear puts scope, tax, deposits, due dates and follow-ups in one place before the payment is late.",
+    "beforeTag": "Before BillClear",
+    "beforeTitle": "Busy, unpaid, chasing.",
+    "beforeLead": "You send a PDF from a template, hope the client notices the due date and lose track of who owes what when two projects overlap.",
+    "beforeItems": [
+      "Invoices built from memory with missing tax, expenses or rush fees.",
+      "Due dates and late fees missing, so every payment becomes a polite reminder.",
+      "No record of which projects are still waiting on a deposit or final payment.",
+      "Hourly rate calculated from the fee, not from the hours actually worked."
+    ],
+    "afterTag": "With BillClear",
+    "afterTitle": "Clear terms, clean ledger.",
+    "afterLead": "You open one workbook, build the invoice from the scope, log the deposit and balance, and see outstanding receivables and your real effective rate at a glance.",
+    "afterItems": [
+      "Invoice line items for time, fixed fees, expenses, rush charges and tax.",
+      "Due dates, grace periods and late-fee wording that you can apply consistently.",
+      "Deposit and milestone tracking so no phase starts unpaid.",
+      "An effective hourly rate view after revisions, admin and payment fees."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Client Invoice & Payment Tracker Workbook",
+        "description": "Four linked worksheets: Invoice Builder, Receivables Tracker, Deposit & Milestone Planner and Effective Rate Review.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Invoice Line & Client Starter",
+        "description": "A clean set of service lines, expense categories and client fields ready to import or copy.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Print-Ready Invoice Template",
+        "description": "A polished invoice layout with line items, payment terms, late-fee wording and remittance details.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Freelance Invoice Formula Card",
+        "description": "A one-page reference for tax, deposits, due dates, late fees and effective hourly rate.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Tracker preview",
+    "title": "See the tracker before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Client Invoice & Payment Tracker Kit — built to be opened, understood and used on the next project.",
+    "sideEyebrow": "Tracker preview",
+    "sideTitle": "One clean ledger from quote to paid.",
+    "sideLead": "No more scrolling bank statements to guess who paid. Build the invoice, log the deposit, track the balance and see your real hourly rate in one place.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a CSV line-item starter, a print-ready invoice template and a one-page formula card.",
+    "imageAlt": "Illustrated preview of the BillClear Client Invoice and Payment Tracker with four worksheet tabs",
+    "tabs": [
+      {
+        "key": "invoice",
+        "label": "Invoice Builder",
+        "sheetTitle": "Invoice_Builder.xlsx · Brand identity sprint · INV-2041",
+        "columns": [
+          "Line item",
+          "Qty",
+          "Rate",
+          "Amount"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Discovery & strategy",
+            "6 h",
+            "$90",
+            "$540"
+          ],
+          [
+            "Identity concepts",
+            "16 h",
+            "$90",
+            "$1,440"
+          ],
+          [
+            "Revision round 1",
+            "4 h",
+            "$90",
+            "$360"
+          ],
+          [
+            "Stock & fonts",
+            "1",
+            "$120",
+            "$120"
+          ],
+          [
+            "Rush fee (15%)",
+            "1",
+            "$351",
+            "$351"
+          ]
+        ],
+        "highlight": [
+          "Total invoice",
+          "—",
+          "—",
+          "$3,042.91"
+        ],
+        "footer": "40% deposit of $1,217.16 due to book; balance due net 30 from delivery.",
+        "pill": "Total $3,042.91"
+      },
+      {
+        "key": "receivables",
+        "label": "Receivables Tracker",
+        "sheetTitle": "Receivables_Tracker.xlsx · March 2027",
+        "columns": [
+          "Invoice",
+          "Client",
+          "Total",
+          "Paid",
+          "Outstanding"
+        ],
+        "numericCols": [
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "INV-2038",
+            "Northline Cafe",
+            "$1,850",
+            "$1,850",
+            "$0"
+          ],
+          [
+            "INV-2039",
+            "Alder Studio",
+            "$3,042.91",
+            "$1,217.16",
+            "$1,825.75"
+          ],
+          [
+            "INV-2040",
+            "Juniper Co.",
+            "$2,400",
+            "$500",
+            "$1,900"
+          ],
+          [
+            "INV-2042",
+            "Harbor Dental",
+            "$3,650",
+            "$0",
+            "$3,650"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "4 invoices",
+          "$10,942.91",
+          "$3,567.16",
+          "$7,375.75"
+        ],
+        "footer": "Outstanding is calculated as invoice total minus payments received, including partial deposits.",
+        "pill": "$7,375.75 outstanding"
+      },
+      {
+        "key": "deposit",
+        "label": "Deposit & Milestones",
+        "sheetTitle": "Milestone_Planner.xlsx · Website rebuild · $6,800",
+        "columns": [
+          "Milestone",
+          "Percent",
+          "Amount",
+          "Due",
+          "Status"
+        ],
+        "numericCols": [
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Deposit · kickoff",
+            "30%",
+            "$2,040",
+            "On signing",
+            "Paid"
+          ],
+          [
+            "Design sign-off",
+            "25%",
+            "$1,700",
+            "Week 2",
+            "Invoiced"
+          ],
+          [
+            "Build & content",
+            "25%",
+            "$1,700",
+            "Week 4",
+            "Pending"
+          ],
+          [
+            "Launch & handoff",
+            "20%",
+            "$1,360",
+            "Week 6",
+            "Pending"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "100%",
+          "$6,800",
+          "—",
+          "—"
+        ],
+        "footer": "Deposits are credited to the project and never treated as extra income.",
+        "pill": "Deposit 30% · holdback 0%"
+      },
+      {
+        "key": "rate",
+        "label": "Effective Rate",
+        "sheetTitle": "Effective_Rate_Review.xlsx · Project comparison",
+        "columns": [
+          "Project",
+          "Fee",
+          "All hours",
+          "Take-home",
+          "Effective rate"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Brand identity",
+            "$3,200",
+            "57",
+            "$2,076.60",
+            "$36.43"
+          ],
+          [
+            "Landing page",
+            "$2,400",
+            "34",
+            "$1,637.40",
+            "$48.16"
+          ],
+          [
+            "Retainer month",
+            "$2,800",
+            "41",
+            "$1,921.80",
+            "$46.87"
+          ],
+          [
+            "Audit sprint",
+            "$1,500",
+            "16",
+            "$1,010.25",
+            "$63.14"
+          ]
+        ],
+        "highlight": [
+          "Portfolio",
+          "$9,900",
+          "148",
+          "$6,646.05",
+          "$44.91"
+        ],
+        "footer": "Effective rate is after expenses, platform and payment fees, revisions, admin hours and tax set-aside.",
+        "pill": "$44.91 blended rate"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Do I need Excel, Google Sheets or special software?",
+      "a": "The tracker is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The invoice line starter is a plain .csv and the invoice template and formula card are PDFs. No macros, add-ins or paid software are required."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-invoice charges or hidden renewals. The free web calculators stay free, and your workbook files are yours to keep and use offline."
+    },
+    {
+      "q": "Can I use it for different kinds of freelance projects?",
+      "a": "Yes. The invoice builder handles hourly work, fixed fees, expenses, rush charges, discounts and tax. The deposit planner works with a deposit and any number of milestones, and the effective rate worksheet compares projects with different fee structures."
+    },
+    {
+      "q": "Does the kit calculate late fees?",
+      "a": "The workbook tracks due dates, grace periods, open balances and late-fee amounts so you can apply the same terms consistently. It is a calculation and bookkeeping aid, not legal advice: confirm that your late-fee terms are disclosed, agreed and enforceable under the law that applies to your business."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you are unsure how to set up your invoice lines or payment terms, email support and we will help you get the tracker running. A one-page formula card is included."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A cleaner path from invoice to paid.",
+    "lead": "Start with the free calculators. When you want one repeatable system for invoices, deposits and receivables, the kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "BillClear Client Invoice & Payment Tracker Kit",
+    "cardTitle": "Invoices, due dates and payments in one clean file.",
+    "cardLead": "A complete offline system for freelancers and small service businesses: build invoices, track receivables, split deposits and milestones, and see your real effective hourly rate.",
+    "note": "No subscription. No per-invoice fees. Works offline.",
+    "features": [
+      "4-tab Client Invoice & Payment Tracker Workbook (.xlsx)",
+      "Invoice line & client starter (.csv)",
+      "Invoice builder with hours, fixed fees, expenses, rush, discounts and tax",
+      "Receivables tracker with paid, outstanding and due-date columns",
+      "Deposit & milestone planner plus print-ready invoice template (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Tracker Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the tracker does not fit your freelance workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Invoice & Payment Tracker",
+    "heroEyebrow": "BillClear Client Invoice & Payment Tracker Kit",
+    "heroTitle": "Send cleaner invoices and know who still owes you.",
+    "heroLead": "Stop rebuilding invoices from memory and scrolling bank statements to guess who paid. Get one offline workbook that keeps invoice lines, due dates, deposits, receivables and your real effective rate in sync — built for freelancers and small service businesses.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-invoice charges. 14-day money-back guarantee.",
+    "cta": "Get the Tracker Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: an invoice builder, a receivables tracker, a deposit and milestone planner, and an effective rate review.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from scope to settled invoice.",
+    "stepsLead": "Set up your service lines and payment terms once. After that, every project invoice and payment follows the same short routine.",
+    "steps": [
+      {
+        "title": "Build the invoice from the scope",
+        "description": "Enter hours, fixed fees, expenses, rush charges and discounts. The invoice builder adds tax, deposit and balance so the client sees one clear total and payment schedule."
+      },
+      {
+        "title": "Track deposits and due dates",
+        "description": "Log the deposit and each milestone or balance payment. The receivables tracker shows what is paid, what is outstanding and which invoices are past due."
+      },
+      {
+        "title": "Review your real effective rate",
+        "description": "Enter platform fees, payment fees, expenses, tax reserve and unbilled admin hours. The effective rate view shows which projects pay well and which quietly drain your week."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them for every client project.",
+    "compareEyebrow": "Free tools vs Tracker Kit",
+    "compareTitle": "Free tools answer one question. The tracker runs the cash cycle.",
+    "compareLead": "The free web calculators stay free. The kit is for freelancers who want one repeatable offline system for invoices, deposits, receivables and rate checks.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Tracker Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Invoice building",
+        "One invoice total calculator",
+        "Invoice Builder tab with line items, tax, deposit and balance"
+      ],
+      [
+        "Due dates & late fees",
+        "One due-date and late-fee calculation",
+        "Receivables tracker with due dates, status and late-fee fields"
+      ],
+      [
+        "Deposits & milestones",
+        "Deposit and milestone split calculator",
+        "Milestone planner with status, percentages and amounts per phase"
+      ],
+      [
+        "Receivables",
+        "Not included",
+        "Invoice-level tracker with total, paid, outstanding and client"
+      ],
+      [
+        "Effective rate",
+        "One project rate check",
+        "Project comparison showing nominal vs effective rate over time"
+      ],
+      [
+        "Client-ready template",
+        "Copyable summary text",
+        "Print-ready invoice PDF plus a line-item CSV starter"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Tracker questions",
+    "faqTitle": "A few things buyers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the kit?",
+        "a": "The main tracker is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The invoice line starter is a plain .csv, and the invoice template and formula card are PDFs. No macros, add-ins or paid software are required."
+      },
+      {
+        "q": "Can I use the tracker if I invoice in different currencies?",
+        "a": "The workbook uses one currency per copy so the totals stay consistent. If you bill in two currencies, save a separate copy for each currency or add a clearly labeled currency column and keep the calculations within each currency. The free calculators use US dollars as the display currency but the math is currency-neutral."
+      },
+      {
+        "q": "Does the kit replace accounting software?",
+        "a": "No. It is an invoicing, receivables and rate-review workbook, not a full double-entry ledger. Use it to prepare and track invoices and payments, then record income and expenses in your accounting or tax system. Keeping both consistent makes year-end much easier."
+      },
+      {
+        "q": "Can I use the invoice template for my agency?",
+        "a": "Yes. Your purchase includes a license to use the templates for your own freelance or small service business and client invoices. You may not resell, share or redistribute the template files themselves. The full license terms are in the Terms of Service."
+      },
+      {
+        "q": "How is the kit different from the free calculators?",
+        "a": "The free tools answer one question at a time. The tracker keeps your invoice lines, tax, deposits, milestone schedule, client balances and effective rate review in one linked offline file, so you are not rebuilding the same project from scratch every time you bill."
+      }
+    ],
+    "buyTitle": "Get the BillClear Client Invoice & Payment Tracker Kit",
+    "buyLead": "Everything you need to build invoices, track receivables, split deposits and see your real hourly rate — without a monthly subscription or a fresh spreadsheet for every client.",
+    "buyBullets": [
+      "4-tab invoice, receivables, milestone and effective rate workbook (.xlsx)",
+      "Invoice line starter (.csv) and two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "invoice-total-calculator",
+      "name": "Freelance Invoice Subtotal & Tax Calculator",
+      "navLabel": "Invoice Calculator",
+      "navHint": "Subtotal, tax and deposit",
+      "cardTitle": "Freelance Invoice Subtotal & Tax Calculator",
+      "cardDescription": "Turn hours, fixed fees, expenses, rush charges, discounts and tax into a clean invoice total and deposit.",
+      "cardCta": "Build an invoice",
+      "icon": "receipt",
+      "seoTitle": "Freelance Invoice Subtotal & Tax Calculator (Free) | BillClear",
+      "seoDescription": "Free freelance invoice calculator: combine hourly work, fixed fees, expenses, rush charges, discounts and tax to get subtotal, tax, total, deposit and balance.",
+      "eyebrow": "Free invoicing tool",
+      "heroTitle": "Freelance Invoice Subtotal & Tax Calculator",
+      "heroLead": "Build a clean invoice total, tax line, deposit and balance before you send it.",
+      "metaPills": [
+        "No sign-up",
+        "Tax + deposit",
+        "Works on mobile"
+      ],
+      "intro": "An invoice should show the client exactly what they are paying for and show you exactly what is left after tax and discounts. This calculator combines hourly work, a fixed fee, expenses, rush charges and discounts, then applies tax and a deposit percentage.",
+      "formulaTitle": "The invoice total formula",
+      "formulaLead": "Start with services, add pass-through expenses and rush work, apply discounts, then calculate tax and deposit.",
+      "formulas": [
+        {
+          "label": "Service subtotal",
+          "code": "(Hours × Hourly rate) + Fixed fee",
+          "note": "Use hours for time-based work and fixed fee for flat deliverables."
+        },
+        {
+          "label": "Rush and discount",
+          "code": "(Service subtotal + Rush fee) − Discount",
+          "note": "Rush applies to services; discount applies after rush so the client sees the real concession."
+        },
+        {
+          "label": "Taxable amount",
+          "code": "Discounted services + (Expenses if taxable)",
+          "note": "Many jurisdictions tax services differently from reimbursed expenses; check local rules."
+        },
+        {
+          "label": "Invoice total",
+          "code": "Discounted services + Expenses + Tax",
+          "note": "Deposit = Total × Deposit %; balance = Total − Deposit."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Labor",
+            "42 h × $85",
+            "$3,570"
+          ],
+          [
+            "Fixed fee",
+            "Strategy workshop",
+            "$500"
+          ],
+          [
+            "Service subtotal",
+            "$3,570 + $500",
+            "$4,070"
+          ],
+          [
+            "Rush fee (10%)",
+            "$4,070 × 10%",
+            "$407"
+          ],
+          [
+            "Discount (5%)",
+            "($4,070 + $407) × 5%",
+            "$223.85"
+          ],
+          [
+            "Discounted services",
+            "$4,070 + $407 − $223.85",
+            "$4,253.15"
+          ],
+          [
+            "Expenses",
+            "Stock photography",
+            "$240"
+          ],
+          [
+            "Taxable amount",
+            "$4,253.15 + $240",
+            "$4,493.15"
+          ],
+          [
+            "Tax (8.25%)",
+            "$4,493.15 × 8.25%",
+            "$370.68"
+          ],
+          [
+            "Invoice total",
+            "$4,253.15 + $240 + $370.68",
+            "$4,863.83"
+          ],
+          [
+            "Deposit (50%)",
+            "$4,863.83 × 50%",
+            "$2,431.92"
+          ]
+        ]
+      },
+      "howToTitle": "How to build an invoice that gets paid",
+      "steps": [
+        "List each deliverable as a line item with a clear quantity and rate; avoid a single lump-sum line for a multi-part project.",
+        "Add reimbursable expenses with receipts or a clear policy so the client understands the pass-through.",
+        "Apply rush charges and discounts as visible lines, not hidden in the hourly rate.",
+        "Check whether tax applies to your services and expenses in your jurisdiction, then set the tax rate in the calculator.",
+        "Set a deposit that covers your upfront costs and time, and state the balance due date in writing."
+      ],
+      "notes": [
+        {
+          "heading": "Why line items protect both sides",
+          "body": "A single lump-sum invoice invites questions about what was included. Clear line items make the scope visible, reduce disputes and make it easier to show why a change order costs more. They also help you notice when a project has quietly grown beyond the quote, which is the moment to issue a change order rather than absorb the work."
+        },
+        {
+          "heading": "Deposits are not income yet",
+          "body": "A deposit is cash received against future work. Keep it in your accounting as deferred revenue or a client deposit until the work is delivered, then apply it to the final invoice. Mixing deposits with earned income makes a good month look better than it is and can leave you short when the work still has to be delivered."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I charge tax on expenses I pass through to a client?",
+          "a": "It depends on your jurisdiction and the type of expense. Some places tax reimbursed expenses, some treat them as disbursements, and some require tax on the full invoice. Check the rule that applies to you or ask an accountant, then use the tax-on-expenses checkbox to match."
+        },
+        {
+          "q": "How much deposit should a freelancer ask for?",
+          "a": "A common range is 30–50% for project work, enough to cover upfront time and any third-party costs. For new clients or large projects, a higher deposit or milestone billing reduces risk. Whatever you choose, put the amount and the balance due date in the quote and invoice."
+        },
+        {
+          "q": "Is a deposit taxable when I receive it?",
+          "a": "Tax rules vary by location and by whether you use cash or accrual accounting. In many places a deposit becomes taxable when it is received or when the work is done, depending on local rules. Keep the deposit clearly labeled and ask a qualified tax professional how to report it."
+        }
+      ],
+      "calc": {
+        "title": "Freelance Invoice Subtotal & Tax Calculator",
+        "subtitle": "Hours, fees, expenses, tax and deposit in one clean total.",
+        "kicker": "Invoice total",
+        "note": "Check local tax rules for services and reimbursed expenses. The deposit is a percentage of the invoice total.",
+        "presets": [
+          {
+            "key": "design-retainer",
+            "label": "Design retainer month",
+            "values": {
+              "hours": 42,
+              "hourlyRate": 85,
+              "fixedFee": 500,
+              "expenses": 240,
+              "rushPct": 10,
+              "discountPct": 5,
+              "taxPct": 8.25,
+              "depositPct": 50,
+              "taxOnExpenses": true
+            }
+          },
+          {
+            "key": "dev-sprint",
+            "label": "Dev sprint",
+            "values": {
+              "hours": 60,
+              "hourlyRate": 110,
+              "fixedFee": 0,
+              "expenses": 0,
+              "rushPct": 0,
+              "discountPct": 0,
+              "taxPct": 7,
+              "depositPct": 40,
+              "taxOnExpenses": true
+            }
+          },
+          {
+            "key": "consulting-day",
+            "label": "Consulting engagement",
+            "values": {
+              "hours": 24,
+              "hourlyRate": 150,
+              "fixedFee": 1800,
+              "expenses": 350,
+              "rushPct": 0,
+              "discountPct": 10,
+              "taxPct": 0,
+              "depositPct": 50,
+              "taxOnExpenses": false
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "hours",
+            "label": "Billable hours",
+            "type": "number",
+            "default": 42,
+            "min": 0,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Hourly rate",
+            "type": "number",
+            "default": 85,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "fixedFee",
+            "label": "Fixed fee",
+            "type": "number",
+            "default": 500,
+            "min": 0,
+            "step": 50,
+            "prefix": "$",
+            "hint": "Flat deliverable or workshop fee"
+          },
+          {
+            "key": "expenses",
+            "label": "Pass-through expenses",
+            "type": "number",
+            "default": 240,
+            "min": 0,
+            "step": 10,
+            "prefix": "$"
+          },
+          {
+            "key": "rushPct",
+            "label": "Rush charge",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 25,
+            "step": 1,
+            "unit": "%",
+            "hint": "Applied to service subtotal"
+          },
+          {
+            "key": "discountPct",
+            "label": "Discount",
+            "type": "range",
+            "default": 5,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "taxPct",
+            "label": "Tax rate",
+            "type": "number",
+            "default": 8.25,
+            "min": 0,
+            "max": 30,
+            "step": 0.25,
+            "unit": "%"
+          },
+          {
+            "key": "depositPct",
+            "label": "Deposit",
+            "type": "range",
+            "default": 50,
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "taxOnExpenses",
+            "label": "Tax expenses as well",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Uncheck if expenses are non-taxable disbursements in your jurisdiction."
+          }
+        ],
+        "compute": "var labor=Math.max(0,Number(v.hours))*Math.max(0,Number(v.hourlyRate));var fixed=Math.max(0,Number(v.fixedFee));var subtotal=labor+fixed;var rush=subtotal*Math.max(0,Number(v.rushPct))/100;var beforeDiscount=subtotal+rush;var discount=beforeDiscount*Math.max(0,Number(v.discountPct))/100;var services=beforeDiscount-discount;var expenses=Math.max(0,Number(v.expenses));var taxable=services+(v.taxOnExpenses?expenses:0);var tax=taxable*Math.max(0,Number(v.taxPct))/100;var total=services+expenses+tax;var deposit=total*Math.min(100,Math.max(0,Number(v.depositPct)))/100;var balance=total-deposit;return {total:total,tax:tax,deposit:deposit,balance:balance,labor:labor,subtotal:subtotal,rushFee:rush,discountAmount:discount,servicesAfterDiscount:services,expenses:expenses,taxableAmount:taxable};",
+        "results": [
+          {
+            "key": "total",
+            "label": "Invoice total",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Services, expenses and tax"
+          },
+          {
+            "key": "tax",
+            "label": "Tax",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Applied to the taxable amount"
+          },
+          {
+            "key": "deposit",
+            "label": "Deposit due",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Deposit percentage of the invoice total"
+          },
+          {
+            "key": "balance",
+            "label": "Balance due",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Invoice total minus deposit"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "labor",
+            "label": "Hourly labor",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "rushFee",
+            "label": "Rush fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "discountAmount",
+            "label": "Discount",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "expenses",
+            "label": "Pass-through expenses",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "tax",
+            "label": "Tax",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "total",
+            "label": "Invoice total",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.discountPct > 10",
+            "level": "warn",
+            "text": "A discount above 10% is a significant concession. Make sure it buys something concrete, such as a longer timeline, a testimonial or a larger scope, and that the scope still covers your costs."
+          },
+          {
+            "when": "v.rushPct > 0",
+            "level": "info",
+            "text": "Rush work is priced. Confirm the client agrees to the rush fee and the shorter timeline in writing before you start."
+          },
+          {
+            "when": "v.taxOnExpenses === false",
+            "level": "info",
+            "text": "Expenses are treated as non-taxable disbursements. Keep receipts and confirm the treatment with your local tax authority or accountant."
+          },
+          {
+            "when": "v.depositPct < 30",
+            "level": "warn",
+            "text": "A deposit below 30% leaves more of the project at risk if a client delays or disappears. Consider a milestone payment before the next phase."
+          }
+        ],
+        "copy": {
+          "title": "BILLCLEAR — INVOICE TOTAL",
+          "lines": [
+            "Services: {hours} h × {hourlyRate}/h + {fixedFee} fixed",
+            "Rush ({rushPct}%): {rushFee} · Discount ({discountPct}%): {discountAmount}",
+            "Discounted services: {servicesAfterDiscount}",
+            "Expenses: {expenses} · Taxable amount: {taxableAmount}",
+            "Tax ({taxPct}%): {tax}",
+            "Invoice total: {total}",
+            "Deposit ({depositPct}%): {deposit} · Balance: {balance}"
+          ],
+          "footer": "Payment terms: deposit due to book, balance due net 30 unless stated otherwise. Confirm tax treatment for your jurisdiction."
+        }
+      }
+    },
+    {
+      "slug": "late-fee-due-date",
+      "name": "Net-30 Due Date & Late Fee Calculator",
+      "navLabel": "Late Fee Calculator",
+      "navHint": "Due date, grace and fee",
+      "cardTitle": "Net-30 Due Date & Late Fee Calculator",
+      "cardDescription": "Set a due date from your payment terms, apply grace days and see the late fee and total due on an overdue invoice.",
+      "cardCta": "Check a due date",
+      "icon": "calendar",
+      "seoTitle": "Net-30 Due Date & Late Fee Calculator (Free) | BillClear",
+      "seoDescription": "Free invoice late fee calculator: set net 15, net 30, net 45, net 60 or custom terms, add grace days and a monthly late fee, and see the due date, fee and total due.",
+      "eyebrow": "Free receivables tool",
+      "heroTitle": "Net-30 Due Date & Late Fee Calculator",
+      "heroLead": "See the due date, the grace period and the late fee before you chase the payment.",
+      "metaPills": [
+        "No sign-up",
+        "Terms + grace days",
+        "Works on mobile"
+      ],
+      "intro": "Payment terms only work when both sides can see the date and the consequence. This calculator turns net 15, net 30, net 45, net 60 or custom terms into a due date, applies a grace period and calculates a simple or monthly compounded late fee on the open balance.",
+      "formulaTitle": "The due-date and late-fee formula",
+      "formulaLead": "The due date comes from the invoice date plus the agreed term. The fee starts after the grace period and is calculated on the unpaid balance.",
+      "formulas": [
+        {
+          "label": "Due date",
+          "code": "Invoice date + Term days",
+          "note": "Terms start from the invoice date unless your contract says otherwise."
+        },
+        {
+          "label": "Fee-bearing days",
+          "code": "max(0, Days overdue − Grace days)",
+          "note": "No fee accrues during the grace period."
+        },
+        {
+          "label": "Simple late fee",
+          "code": "Open balance × Monthly fee % × (Fee-bearing days ÷ 30)",
+          "note": "Charge the monthly rate pro rata for the days beyond grace."
+        },
+        {
+          "label": "Monthly compounded fee",
+          "code": "Open balance × ((1 + Monthly fee %) ^ (Fee-bearing days ÷ 30) − 1)",
+          "note": "Use only if your contract and local law allow compounding."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Invoice amount",
+            "Open invoice",
+            "$2,400"
+          ],
+          [
+            "Terms",
+            "Net 30",
+            "30 days"
+          ],
+          [
+            "Due date",
+            "Invoice date + 30 days",
+            "Day 30"
+          ],
+          [
+            "Grace period",
+            "5 days",
+            "Fee starts day 36"
+          ],
+          [
+            "Days overdue",
+            "Day 56",
+            "20 days"
+          ],
+          [
+            "Fee-bearing days",
+            "20 − 5",
+            "15 days"
+          ],
+          [
+            "Simple late fee at 1.5%",
+            "$2,400 × 1.5% × (15 ÷ 30)",
+            "$18.00"
+          ],
+          [
+            "Total due",
+            "$2,400 + $18.00",
+            "$2,418.00"
+          ]
+        ]
+      },
+      "howToTitle": "How to set payment terms that clients understand",
+      "steps": [
+        "Put the payment term on the quote and the invoice, not only in the contract, and state the due date as a date rather than net 30 alone.",
+        "Decide on a short grace period and apply it consistently; a five-day grace period can preserve a relationship while still creating a deadline.",
+        "State the late fee as a monthly percentage or a flat fee, and check that the rate is enforceable under your local law and your contract.",
+        "Send a reminder before the due date and a second notice immediately after the grace period.",
+        "Keep a record of the date each notice was sent and the amount outstanding, including any partial payment."
+      ],
+      "notes": [
+        {
+          "heading": "Net 30 means 30 days from the invoice date",
+          "body": "Net 30 is a payment term, not a promise to pay on the 30th of the month. Unless the contract says otherwise, the due date is 30 days after the invoice date. For example, an invoice dated March 4 is due April 3. If a client wants a specific calendar date, agree it in writing and put that date on the invoice."
+        },
+        {
+          "heading": "Late fees need to be in the agreement",
+          "body": "A late fee is easiest to enforce when it is written into the quote, contract or invoice terms and the client has agreed to it. Keep the rate reasonable and check the limits in your jurisdiction. The goal is not to profit from the fee; it is to make the cost of late payment visible and to encourage on-time payment."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is net 30 from the invoice date or the end of the month?",
+          "a": "Standard net 30 runs from the invoice date unless your contract says end of month. An invoice dated March 4 is due April 3. If you want end-of-month terms, write net 30 from month end in the agreement and state the exact due date on the invoice."
+        },
+        {
+          "q": "What is a reasonable late fee for a freelancer?",
+          "a": "A common arrangement is 1–1.5% per month on the outstanding balance, or a flat fee after a grace period. What matters is that the rate is disclosed, agreed and allowed in your jurisdiction. Check your local limits before adding compounding or a high rate."
+        },
+        {
+          "q": "How should I handle a partial payment?",
+          "a": "Apply the partial payment to the oldest outstanding invoice first unless your agreement says otherwise, then recalculate the late fee on the remaining balance. The calculator lets you enter a partial payment so the fee is based on the open amount, not the original invoice."
+        }
+      ],
+      "calc": {
+        "title": "Net-30 Due Date & Late Fee Calculator",
+        "subtitle": "Terms, due date, grace period and fee on the open balance.",
+        "kicker": "Total due",
+        "note": "The due date uses today's date plus the term. Late fees are calculated for the days overdue you enter. Check your contract and local law before charging a fee.",
+        "presets": [
+          {
+            "key": "net30-10days-late",
+            "label": "Net 30 · 35 days past due",
+            "values": {
+              "invoiceAmount": 2400,
+              "terms": "net30",
+              "customDays": 30,
+              "graceDays": 5,
+              "lateFeePctMonthly": 1.5,
+              "daysOverdue": 35,
+              "compounding": "simple",
+              "partialPayment": 0
+            }
+          },
+          {
+            "key": "net30-45days-late",
+            "label": "Net 30 · partial payment",
+            "values": {
+              "invoiceAmount": 3200,
+              "terms": "net30",
+              "customDays": 30,
+              "graceDays": 5,
+              "lateFeePctMonthly": 1.5,
+              "daysOverdue": 75,
+              "compounding": "monthly",
+              "partialPayment": 500
+            }
+          },
+          {
+            "key": "net15-grace",
+            "label": "Net 15 · within grace",
+            "values": {
+              "invoiceAmount": 1800,
+              "terms": "net15",
+              "customDays": 15,
+              "graceDays": 7,
+              "lateFeePctMonthly": 1,
+              "daysOverdue": 20,
+              "compounding": "simple",
+              "partialPayment": 0
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "invoiceAmount",
+            "label": "Invoice amount",
+            "type": "number",
+            "default": 2400,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "terms",
+            "label": "Payment terms",
+            "type": "select",
+            "default": "net30",
+            "options": [
+              {
+                "value": "due_on_receipt",
+                "label": "Due on receipt (0 days)"
+              },
+              {
+                "value": "net15",
+                "label": "Net 15"
+              },
+              {
+                "value": "net30",
+                "label": "Net 30"
+              },
+              {
+                "value": "net45",
+                "label": "Net 45"
+              },
+              {
+                "value": "net60",
+                "label": "Net 60"
+              },
+              {
+                "value": "custom",
+                "label": "Custom days"
+              }
+            ]
+          },
+          {
+            "key": "customDays",
+            "label": "Custom term days",
+            "type": "number",
+            "default": 30,
+            "min": 0,
+            "max": 180,
+            "step": 1,
+            "unit": "d",
+            "hint": "Used only when payment terms is Custom"
+          },
+          {
+            "key": "graceDays",
+            "label": "Grace days",
+            "type": "number",
+            "default": 5,
+            "min": 0,
+            "max": 30,
+            "step": 1,
+            "unit": "d"
+          },
+          {
+            "key": "lateFeePctMonthly",
+            "label": "Late fee per month",
+            "type": "number",
+            "default": 1.5,
+            "min": 0,
+            "max": 5,
+            "step": 0.25,
+            "unit": "%"
+          },
+          {
+            "key": "daysOverdue",
+            "label": "Days past due date",
+            "type": "number",
+            "default": 35,
+            "min": 0,
+            "max": 365,
+            "step": 1,
+            "unit": "d"
+          },
+          {
+            "key": "compounding",
+            "label": "Fee method",
+            "type": "select",
+            "default": "simple",
+            "options": [
+              {
+                "value": "simple",
+                "label": "Simple (pro rata monthly)"
+              },
+              {
+                "value": "monthly",
+                "label": "Monthly compounding"
+              }
+            ]
+          },
+          {
+            "key": "partialPayment",
+            "label": "Partial payment received",
+            "type": "number",
+            "default": 0,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var base=Math.max(0,Number(v.invoiceAmount))-Math.max(0,Number(v.partialPayment));base=Math.max(0,base);var termMap={due_on_receipt:0,net15:15,net30:30,net45:45,net60:60};var termDays=v.terms==='custom'?Math.max(0,Math.round(Number(v.customDays))):(termMap[v.terms]!==undefined?termMap[v.terms]:30);var due=new Date();due.setDate(due.getDate()+termDays);var dueDate=due.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});var grace=Math.max(0,Math.round(Number(v.graceDays)));var overdue=Math.max(0,Math.round(Number(v.daysOverdue)));var feeDays=Math.max(0,overdue-grace);var monthlyPct=Math.max(0,Number(v.lateFeePctMonthly));var months=feeDays/30;var fee=base>0&&feeDays>0?(v.compounding==='monthly'?base*(Math.pow(1+monthlyPct/100,months)-1):base*(monthlyPct/100)*months):0;var totalDue=base+fee;var effectiveAnnual=base>0&&feeDays>0?fee/base*(365/feeDays)*100:0;return {totalDue:totalDue,lateFee:fee,dueDate:dueDate,feeDays:feeDays,openBalance:base,invoiceAmount:Math.max(0,Number(v.invoiceAmount)),termDays:termDays,daysOverdue:overdue,effectiveAnnualPct:effectiveAnnual};",
+        "results": [
+          {
+            "key": "totalDue",
+            "label": "Total due now",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Open balance plus late fee"
+          },
+          {
+            "key": "lateFee",
+            "label": "Late fee",
+            "format": "currency",
+            "digits": 2,
+            "sub": "After the grace period"
+          },
+          {
+            "key": "dueDate",
+            "label": "Due date",
+            "format": "text",
+            "sub": "Invoice date plus payment terms"
+          },
+          {
+            "key": "feeDays",
+            "label": "Fee-bearing days",
+            "format": "integer",
+            "sub": "Days past due after grace"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "openBalance",
+            "label": "Open balance",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "termDays",
+            "label": "Payment term days",
+            "format": "integer"
+          },
+          {
+            "key": "feeDays",
+            "label": "Fee-bearing days",
+            "format": "integer"
+          },
+          {
+            "key": "lateFee",
+            "label": "Late fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "totalDue",
+            "label": "Total due",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.feeDays <= 0",
+            "level": "info",
+            "text": "The invoice is inside the grace period. No late fee is due yet; send a friendly reminder before the grace ends."
+          },
+          {
+            "when": "m.effectiveAnnualPct > 30",
+            "level": "warn",
+            "text": "The effective annualized fee is above 30%. Check that the monthly rate is permitted by your contract and local law before charging it."
+          },
+          {
+            "when": "v.lateFeePctMonthly > 2",
+            "level": "info",
+            "text": "A monthly late fee above 2% is high. Confirm it is enforceable and clearly disclosed before sending a notice."
+          },
+          {
+            "when": "v.partialPayment > 0",
+            "level": "ok",
+            "text": "The fee is calculated on the open balance after the partial payment. Keep the payment date and amount in your records."
+          }
+        ],
+        "copy": {
+          "title": "BILLCLEAR — PAYMENT TERMS & LATE FEE",
+          "lines": [
+            "Invoice: {invoiceAmount} · partial payment: {partialPayment} · open balance: {openBalance}",
+            "Terms: {terms} ({termDays} days) · due date: {dueDate}",
+            "Days past due: {daysOverdue} · grace days: {graceDays} · fee-bearing days: {feeDays}",
+            "Late fee ({lateFeePctMonthly}% per month, {compounding}): {lateFee}",
+            "Total due now: {totalDue}"
+          ],
+          "footer": "This is a calculation aid, not legal advice. Confirm your late-fee terms are disclosed, agreed and enforceable in your jurisdiction."
+        }
+      }
+    },
+    {
+      "slug": "effective-hourly-rate",
+      "name": "After-Fee Effective Hourly Rate Calculator",
+      "navLabel": "Effective Hourly Rate",
+      "navHint": "Real pay after fees and admin",
+      "cardTitle": "After-Fee Effective Hourly Rate Calculator",
+      "cardDescription": "Calculate what you actually earn per hour after platforms, payment fees, expenses, taxes, admin and revisions.",
+      "cardCta": "Check your rate",
+      "icon": "gauge",
+      "seoTitle": "After-Fee Effective Hourly Rate Calculator (Free) | BillClear",
+      "seoDescription": "Free freelance effective hourly rate calculator: subtract platform fees, payment fees, expenses and tax set-aside, and include admin and revision hours to see your real rate.",
+      "eyebrow": "Free rate-check tool",
+      "heroTitle": "After-Fee Effective Hourly Rate Calculator",
+      "heroLead": "See what a project really pays per hour after fees, expenses, tax and the hours nobody invoices.",
+      "metaPills": [
+        "No sign-up",
+        "Real take-home",
+        "Works on mobile"
+      ],
+      "intro": "A project fee divided by billed hours is a nominal rate, not what you earn. This calculator subtracts platform and payment fees and expenses, sets aside tax, adds admin and revision hours, and shows the effective hourly rate you can compare with your target.",
+      "formulaTitle": "The effective hourly rate formula",
+      "formulaLead": "The gap between nominal and effective rate is the cost of doing business: fees, expenses, tax and unpaid hours.",
+      "formulas": [
+        {
+          "label": "Net after fees and expenses",
+          "code": "Fee × (1 − Platform fee %) × (1 − Payment fee %) − Expenses",
+          "note": "Fees are applied sequentially, which matches most platforms and processors."
+        },
+        {
+          "label": "Take-home after tax",
+          "code": "Net after fees × (1 − Tax set-aside %)",
+          "note": "The tax set-aside is money reserved for income tax, not spending money."
+        },
+        {
+          "label": "Effective hours",
+          "code": "Billed hours + Admin hours + Revision hours",
+          "note": "Include quoting, onboarding, invoicing and revisions that were not billed separately."
+        },
+        {
+          "label": "Effective hourly rate",
+          "code": "Take-home after tax ÷ Effective hours",
+          "note": "Compare this with your target rate, not with the nominal fee per billed hour."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Project fee",
+            "Brand identity sprint",
+            "$3,200"
+          ],
+          [
+            "Platform fee (5%)",
+            "$3,200 × 5%",
+            "$160"
+          ],
+          [
+            "Payment fee (3%)",
+            "$3,040 × 3%",
+            "$91.20"
+          ],
+          [
+            "Expenses",
+            "Stock assets",
+            "$180"
+          ],
+          [
+            "Net after fees",
+            "$3,200 − $160 − $91.20 − $180",
+            "$2,768.80"
+          ],
+          [
+            "Tax set-aside (25%)",
+            "$2,768.80 × 25%",
+            "$692.20"
+          ],
+          [
+            "Take-home",
+            "$2,768.80 − $692.20",
+            "$2,076.60"
+          ],
+          [
+            "Effective hours",
+            "46 billed + 6 admin + 5 revisions",
+            "57 h"
+          ],
+          [
+            "Effective hourly rate",
+            "$2,076.60 ÷ 57",
+            "$36.43"
+          ]
+        ]
+      },
+      "howToTitle": "How to use your effective rate to price better",
+      "steps": [
+        "Start with the total fee the client agreed to pay, not the amount that lands after fees.",
+        "Enter the platform and payment percentages your tools actually charge, and subtract any project expenses you paid yourself.",
+        "Set aside a realistic tax percentage for income tax and self-employment contributions where they apply.",
+        "Count every hour that belongs to the project: billed work, admin, calls, revisions and the time spent chasing payment.",
+        "Compare the effective rate with your target. If it is low, raise the fee, cut fees or admin time, or cap revisions in the scope."
+      ],
+      "notes": [
+        {
+          "heading": "The admin and revision hours are real",
+          "body": "Quoting, onboarding, invoices, follow-up emails and revision rounds consume hours that rarely appear on the invoice. If you ignore them, a project can look profitable on paper while paying less per hour than a local job. Counting them does not mean every hour must be billed; it means the price must be set with the full time in view."
+        },
+        {
+          "heading": "Fees are part of your pricing",
+          "body": "A 5% platform fee plus a 3% payment fee does not sound like much, but together they remove nearly 8% of the fee before expenses and tax. When you compare a direct client with a marketplace lead, compare the effective rate, not the headline fee. A lower direct fee can pay more per hour than a higher marketplace fee once fees and admin are counted."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a good effective hourly rate for a freelancer?",
+          "a": "Start from your target annual take-home pay plus business costs, divide by realistic billable hours after admin and revisions, and compare that with the calculator's result. If the effective rate is below your target, the project needs a higher fee, lower fees or a tighter scope."
+        },
+        {
+          "q": "Should I subtract tax from my hourly rate?",
+          "a": "Keeping a tax set-aside in the calculation shows what is genuinely available to pay yourself. The percentage depends on where you live, your total income and your business structure. The calculator uses it as a planning reserve, not as tax advice."
+        },
+        {
+          "q": "Do platform fees and payment fees stack?",
+          "a": "Yes. Most marketplaces charge their fee on the project amount, and the payment processor charges on the amount that remains. The calculator applies them sequentially, which is conservative and matches how the money usually arrives."
+        }
+      ],
+      "calc": {
+        "title": "After-Fee Effective Hourly Rate Calculator",
+        "subtitle": "Fees, expenses, tax set-aside, admin and revisions in one rate.",
+        "kicker": "Effective hourly rate",
+        "note": "Fees are applied sequentially. Admin and revision hours are added to billed hours before dividing take-home pay.",
+        "presets": [
+          {
+            "key": "design-project",
+            "label": "Brand design project",
+            "values": {
+              "projectFee": 3200,
+              "hoursWorked": 46,
+              "expenses": 180,
+              "platformFeePct": 5,
+              "paymentFeePct": 3,
+              "taxSetAsidePct": 25,
+              "unpaidAdminHours": 6,
+              "revisionsHours": 5
+            }
+          },
+          {
+            "key": "dev-retainer",
+            "label": "Dev retainer month",
+            "values": {
+              "projectFee": 6800,
+              "hoursWorked": 88,
+              "expenses": 0,
+              "platformFeePct": 0,
+              "paymentFeePct": 2.9,
+              "taxSetAsidePct": 30,
+              "unpaidAdminHours": 8,
+              "revisionsHours": 10
+            }
+          },
+          {
+            "key": "consulting-engagement",
+            "label": "Consulting engagement",
+            "values": {
+              "projectFee": 2400,
+              "hoursWorked": 16,
+              "expenses": 350,
+              "platformFeePct": 0,
+              "paymentFeePct": 3,
+              "taxSetAsidePct": 28,
+              "unpaidAdminHours": 4,
+              "revisionsHours": 2
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "projectFee",
+            "label": "Project fee",
+            "type": "number",
+            "default": 3200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "hoursWorked",
+            "label": "Billed project hours",
+            "type": "number",
+            "default": 46,
+            "min": 0,
+            "step": 1,
+            "unit": "h"
+          },
+          {
+            "key": "expenses",
+            "label": "Project expenses",
+            "type": "number",
+            "default": 180,
+            "min": 0,
+            "step": 10,
+            "prefix": "$",
+            "hint": "Costs you paid personally"
+          },
+          {
+            "key": "platformFeePct",
+            "label": "Platform fee",
+            "type": "range",
+            "default": 5,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%",
+            "hint": "Marketplace or agency fee"
+          },
+          {
+            "key": "paymentFeePct",
+            "label": "Payment processing fee",
+            "type": "range",
+            "default": 3,
+            "min": 0,
+            "max": 6,
+            "step": 0.1,
+            "unit": "%"
+          },
+          {
+            "key": "taxSetAsidePct",
+            "label": "Tax set-aside",
+            "type": "number",
+            "default": 25,
+            "min": 0,
+            "max": 50,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "unpaidAdminHours",
+            "label": "Unpaid admin hours",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "step": 0.5,
+            "unit": "h",
+            "hint": "Quoting, onboarding, invoicing"
+          },
+          {
+            "key": "revisionsHours",
+            "label": "Revision hours",
+            "type": "number",
+            "default": 5,
+            "min": 0,
+            "step": 0.5,
+            "unit": "h",
+            "hint": "Included revisions beyond the billed work"
+          }
+        ],
+        "compute": "var fee=Math.max(0,Number(v.projectFee));var platform=Math.max(0,Number(v.platformFeePct));var payment=Math.max(0,Number(v.paymentFeePct));var afterPlatform=fee*(1-platform/100);var afterPayment=afterPlatform*(1-payment/100);var netAfterFees=afterPayment-Math.max(0,Number(v.expenses));var tax=Math.min(80,Math.max(0,Number(v.taxSetAsidePct)));var takeHome=netAfterFees*(1-tax/100);var billed=Math.max(0,Number(v.hoursWorked));var totalHours=billed+Math.max(0,Number(v.unpaidAdminHours))+Math.max(0,Number(v.revisionsHours));var effectiveRate=totalHours>0?takeHome/totalHours:0;var nominalRate=billed>0?fee/billed:0;var rateLeakPct=nominalRate>0?(1-effectiveRate/nominalRate)*100:0;return {effectiveRate:effectiveRate,nominalRate:nominalRate,totalHours:totalHours,rateLeakPct:rateLeakPct,netAfterFees:netAfterFees,platformFeeDollars:fee-afterPlatform,paymentFeeDollars:afterPlatform-afterPayment,expenses:Math.max(0,Number(v.expenses)),taxSetAside:netAfterFees*tax/100,takeHome:takeHome};",
+        "results": [
+          {
+            "key": "effectiveRate",
+            "label": "Effective hourly rate",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Take-home after tax divided by all project hours"
+          },
+          {
+            "key": "nominalRate",
+            "label": "Nominal rate",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Project fee divided by billed hours"
+          },
+          {
+            "key": "totalHours",
+            "label": "Total project hours",
+            "format": "number",
+            "digits": 1,
+            "sub": "Billed hours plus admin and revisions"
+          },
+          {
+            "key": "rateLeakPct",
+            "label": "Rate leakage",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Share of nominal rate lost to fees and unpaid time"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "platformFeeDollars",
+            "label": "Platform fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "paymentFeeDollars",
+            "label": "Payment fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "expenses",
+            "label": "Project expenses",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "taxSetAside",
+            "label": "Tax set-aside",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "takeHome",
+            "label": "Take-home after tax",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "totalHours",
+            "label": "Total project hours",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.nominalRate > 0 && m.effectiveRate < m.nominalRate * 0.65",
+            "level": "warn",
+            "text": "Effective rate is more than 35% below your nominal rate. Look at fees, expenses and unbilled hours; a price increase or a tighter revision cap may be needed."
+          },
+          {
+            "when": "m.totalHours > 0 && (Number(v.unpaidAdminHours) + Number(v.revisionsHours)) > Number(v.hoursWorked) * 0.3",
+            "level": "info",
+            "text": "Admin and revision hours add more than 30% to billed hours. Track where they go and consider charging for extra revisions or simplifying onboarding."
+          },
+          {
+            "when": "v.platformFeePct > 5",
+            "level": "info",
+            "text": "A platform fee above 5% takes a meaningful share of the fee. Compare the effective rate with direct client work before taking the next project."
+          },
+          {
+            "when": "v.taxSetAsidePct < 20",
+            "level": "info",
+            "text": "A tax set-aside below 20% may be optimistic depending on where you live and your income. Adjust to your own rate and keep the reserve separate."
+          }
+        ],
+        "copy": {
+          "title": "BILLCLEAR — EFFECTIVE HOURLY RATE",
+          "lines": [
+            "Project fee: {projectFee} · billed hours: {hoursWorked}",
+            "Platform fee: {platformFeePct}% ({platformFeeDollars}) · payment fee: {paymentFeePct}% ({paymentFeeDollars})",
+            "Expenses: {expenses} · tax set-aside ({taxSetAsidePct}%): {taxSetAside}",
+            "Take-home after tax reserve: {takeHome}",
+            "Total project hours: {totalHours} (billed + admin + revisions)",
+            "Nominal rate: {nominalRate}/h · effective rate: {effectiveRate}/h",
+            "Rate leakage: {rateLeakPct}%"
+          ],
+          "footer": "Planning estimate only. Tax set-aside is a reserve, not tax advice; confirm your rate with a qualified professional."
+        }
+      }
+    },
+    {
+      "slug": "milestone-deposit-split",
+      "name": "Project Deposit & Milestone Split Calculator",
+      "navLabel": "Milestone Split Calculator",
+      "navHint": "Deposit, milestones and holdback",
+      "cardTitle": "Project Deposit & Milestone Split Calculator",
+      "cardDescription": "Split a project fee into a deposit, equal milestone payments and a final holdback, with fees and net take-home.",
+      "cardCta": "Split a project",
+      "icon": "wallet",
+      "seoTitle": "Project Deposit & Milestone Payment Split Calculator (Free) | BillClear",
+      "seoDescription": "Free milestone billing calculator: split a project fee into a deposit, equal milestone payments and a final holdback, and see processing fees and net take-home.",
+      "eyebrow": "Free milestone tool",
+      "heroTitle": "Project Deposit & Milestone Split Calculator",
+      "heroLead": "Turn a project fee into a deposit, milestone payments and a holdback you can put in the contract.",
+      "metaPills": [
+        "No sign-up",
+        "Deposit + milestones",
+        "Works on mobile"
+      ],
+      "intro": "Milestone billing reduces risk for both sides, but the split needs to be clear before work starts. This calculator turns a total fee into a deposit, equal milestone payments and a final holdback, then shows processing fees and the net amount you keep.",
+      "formulaTitle": "The milestone split formula",
+      "formulaLead": "The deposit is paid up front. The remaining fee is divided between milestone payments and a final holdback released on acceptance.",
+      "formulas": [
+        {
+          "label": "Deposit",
+          "code": "Total fee × Deposit % ÷ 100",
+          "note": "Paid on signing or kickoff to reserve time and cover startup costs."
+        },
+        {
+          "label": "Milestone pool",
+          "code": "Total fee − Deposit − Holdback",
+          "note": "Split into equal payments across the number of milestones."
+        },
+        {
+          "label": "Final payment",
+          "code": "Holdback + Last milestone payment",
+          "note": "The holdback is released after final acceptance; the last milestone is invoiced at its completion."
+        },
+        {
+          "label": "Net after fees",
+          "code": "Total fee × (1 − Processing fee %) × (1 − Platform fee %)",
+          "note": "Fees are applied sequentially to the total fee."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Total project fee",
+            "Website rebuild",
+            "$6,800"
+          ],
+          [
+            "Deposit (30%)",
+            "$6,800 × 30%",
+            "$2,040"
+          ],
+          [
+            "Holdback (10%)",
+            "$6,800 × 10%",
+            "$680"
+          ],
+          [
+            "Milestone pool",
+            "$6,800 − $2,040 − $680",
+            "$4,080"
+          ],
+          [
+            "Each milestone (2)",
+            "$4,080 ÷ 2",
+            "$2,040"
+          ],
+          [
+            "Final payment",
+            "$680 + $2,040",
+            "$2,720"
+          ],
+          [
+            "Processing fee (2.9%)",
+            "$6,800 × 2.9%",
+            "$197.20"
+          ],
+          [
+            "Net after fees",
+            "$6,800 − $197.20",
+            "$6,602.80"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a milestone schedule that protects both sides",
+      "steps": [
+        "Set the deposit high enough to cover kickoff time and any third-party costs before the first milestone.",
+        "Choose milestones that match real deliverables or decisions the client can verify, not arbitrary dates.",
+        "Keep the holdback modest and define the acceptance criteria and review window in writing.",
+        "Invoice each milestone as soon as it is reached and state the payment term for that invoice.",
+        "Log payments as they arrive and apply them to the correct milestone so the outstanding balance stays accurate."
+      ],
+      "notes": [
+        {
+          "heading": "Why milestones beat one big invoice",
+          "body": "A single invoice at the end asks the client to trust the whole project before paying anything, and asks you to carry the full cost of the work. Milestones spread both risk and cash flow. Each payment is tied to a visible piece of progress, which makes it easier for the client to approve and easier for you to keep working."
+        },
+        {
+          "heading": "The holdback needs clear release conditions",
+          "body": "A holdback protects the client until final acceptance, but without clear criteria it can become an indefinite discount. Define what acceptance means, who reviews the work, how long the review takes and what happens if no feedback arrives by the deadline. Put the release condition on the milestone schedule and reference it in the invoice."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much should a deposit be for a freelance project?",
+          "a": "Thirty to fifty percent is common for project work. New clients, large scopes and projects with paid third-party costs often justify a higher deposit. The deposit should cover the work before the first milestone and show the client that the schedule is committed."
+        },
+        {
+          "q": "What is a holdback in a freelance contract?",
+          "a": "A holdback is the share of the fee held back until final acceptance. It protects the client if deliverables are incomplete and protects the freelancer by making the acceptance process explicit. Keep the holdback reasonable, define the acceptance criteria and set a short review window so payment is not delayed indefinitely."
+        },
+        {
+          "q": "Should I charge a deposit on a retainer?",
+          "a": "Retainers often work better as prepaid monthly billing or a smaller onboarding deposit plus monthly invoices. Use a deposit when the work has a defined start and a large upfront commitment; use a retainer for ongoing capacity."
+        }
+      ],
+      "calc": {
+        "title": "Project Deposit & Milestone Split Calculator",
+        "subtitle": "Deposit, milestone payments, holdback and net after fees.",
+        "kicker": "Deposit due",
+        "note": "The milestone count is the number of milestone payments. The final payment combines the holdback with the last milestone.",
+        "presets": [
+          {
+            "key": "brand-identity",
+            "label": "Brand identity $6,800",
+            "values": {
+              "totalFee": 6800,
+              "depositPct": 30,
+              "milestoneCount": "2",
+              "holdbackPct": 10,
+              "processingFeePct": 2.9,
+              "platformFeePct": 0
+            }
+          },
+          {
+            "key": "website-build",
+            "label": "Website build $12,500",
+            "values": {
+              "totalFee": 12500,
+              "depositPct": 40,
+              "milestoneCount": "3",
+              "holdbackPct": 10,
+              "processingFeePct": 2.9,
+              "platformFeePct": 0
+            }
+          },
+          {
+            "key": "ongoing-campaign",
+            "label": "Campaign $4,200",
+            "values": {
+              "totalFee": 4200,
+              "depositPct": 25,
+              "milestoneCount": "2",
+              "holdbackPct": 15,
+              "processingFeePct": 3,
+              "platformFeePct": 5
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "totalFee",
+            "label": "Total project fee",
+            "type": "number",
+            "default": 6800,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "depositPct",
+            "label": "Deposit",
+            "type": "range",
+            "default": 30,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "milestoneCount",
+            "label": "Number of milestones",
+            "type": "select",
+            "default": "2",
+            "options": [
+              {
+                "value": "1",
+                "label": "1 milestone"
+              },
+              {
+                "value": "2",
+                "label": "2 milestones"
+              },
+              {
+                "value": "3",
+                "label": "3 milestones"
+              },
+              {
+                "value": "4",
+                "label": "4 milestones"
+              }
+            ]
+          },
+          {
+            "key": "holdbackPct",
+            "label": "Final holdback",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 30,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "processingFeePct",
+            "label": "Payment processing fee",
+            "type": "range",
+            "default": 2.9,
+            "min": 0,
+            "max": 6,
+            "step": 0.1,
+            "unit": "%"
+          },
+          {
+            "key": "platformFeePct",
+            "label": "Platform fee",
+            "type": "range",
+            "default": 0,
+            "min": 0,
+            "max": 15,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var fee=Math.max(0,Number(v.totalFee));var depositPct=Math.min(100,Math.max(0,Number(v.depositPct)));var holdbackPct=Math.min(100,Math.max(0,Number(v.holdbackPct)));var deposit=fee*depositPct/100;var holdback=fee*holdbackPct/100;var count=Math.max(1,Math.round(Number(v.milestoneCount)));var pool=Math.max(0,fee-deposit-holdback);var each=pool/count;var finalPayment=holdback+each;var processing=Math.max(0,Number(v.processingFeePct));var platform=Math.max(0,Number(v.platformFeePct));var afterProcessing=fee*(1-processing/100);var afterPlatform=afterProcessing*(1-platform/100);var net=afterPlatform;return {deposit:deposit,eachMilestone:each,finalPayment:finalPayment,netAfterFees:net,milestonePool:pool,holdback:holdback,processingFee:fee-afterProcessing,platformFee:afterProcessing-afterPlatform,totalFees:fee-net,milestoneCount:count,depositPct:depositPct};",
+        "results": [
+          {
+            "key": "deposit",
+            "label": "Deposit due now",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Paid on signing or kickoff"
+          },
+          {
+            "key": "eachMilestone",
+            "label": "Each milestone payment",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Milestone pool divided equally"
+          },
+          {
+            "key": "finalPayment",
+            "label": "Final payment",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Holdback plus the last milestone"
+          },
+          {
+            "key": "netAfterFees",
+            "label": "Net after fees",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Processing and platform fees removed"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "milestonePool",
+            "label": "Milestone pool",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "holdback",
+            "label": "Final holdback",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "processingFee",
+            "label": "Processing fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "platformFee",
+            "label": "Platform fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "totalFees",
+            "label": "Total fees",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "netAfterFees",
+            "label": "Net after fees",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.depositPct < 25",
+            "level": "warn",
+            "text": "A deposit below 25% leaves more of the project exposed before the first payment. For new clients or large scopes, consider 30–50%."
+          },
+          {
+            "when": "v.holdbackPct > 20",
+            "level": "warn",
+            "text": "A holdback above 20% can strain cash flow while you wait for final acceptance. Make sure the acceptance criteria and review window are clear and short."
+          },
+          {
+            "when": "m.totalFees > v.totalFee * 0.05",
+            "level": "info",
+            "text": "Fees take more than 5% of the fee. Price them into the project or compare a lower-fee payment route."
+          },
+          {
+            "when": "m.deposit > 0",
+            "level": "ok",
+            "text": "Put the deposit percentage, milestone dates and holdback release conditions in the written agreement before work begins."
+          }
+        ],
+        "copy": {
+          "title": "BILLCLEAR — MILESTONE PAYMENT SCHEDULE",
+          "lines": [
+            "Total project fee: {totalFee}",
+            "Deposit ({depositPct}%): {deposit}",
+            "Milestones: {milestoneCount} × {eachMilestone} (milestone pool {milestonePool})",
+            "Holdback ({holdbackPct}%): {holdback} · final payment: {finalPayment}",
+            "Processing fee: {processingFee} · platform fee: {platformFee}",
+            "Net after fees: {netAfterFees}"
+          ],
+          "footer": "Payment schedule only. Put milestone acceptance criteria and late-payment terms in the signed agreement."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "freelance invoice calculator with tax",
+    "net 30 due date and late fee calculator",
+    "effective hourly rate calculator freelancer",
+    "project deposit and milestone calculator",
+    "freelance invoice template with deposit",
+    "client payment tracker spreadsheet",
+    "late payment fee calculator invoice",
+    "freelance rate after taxes and fees",
+    "invoice subtotal tax discount calculator",
+    "milestone billing schedule template",
+    "accounts receivable tracker for freelancers",
+    "freelance deposit percentage invoice",
+    "project fee installment calculator",
+    "freelance invoice with rush fee template",
+    "client invoice payment terms calculator"
+  ],
+  "guides": [
+    "freelance-invoice-total-tax-deposit",
+    "effective-hourly-rate-freelance-fees"
+  ]
+}

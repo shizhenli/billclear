@@ -1,0 +1,36 @@
+{
+  "slug": "billclear",
+  "siteId": "G05-billclear",
+  "brandName": "BillClear",
+  "tagline": "Clean Client Invoicing & Receivable Tracking",
+  "niche": "freelancers and small service businesses issuing invoices",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/billclear",
+  "ga4MeasurementId": "",
+  "productName": "Client Invoice & Payment Tracker Kit",
+  "productShortName": "Invoice & Payment Tracker",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_1uPPY3Lwp0g8A8loBGaGlI",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "swiss-clean",
+  "heroImage": "/images/billclear-hero.jpg",
+  "guideSlugs": [
+    "freelance-invoice-total-tax-deposit",
+    "effective-hourly-rate-freelance-fees"
+  ],
+  "tools": [
+    "/tools/invoice-total-calculator/",
+    "/tools/late-fee-due-date/",
+    "/tools/effective-hourly-rate/",
+    "/tools/milestone-deposit-split/"
+  ],
+  "theme": {
+    "bg": "#F9FAFB",
+    "surface": "#FFFFFF",
+    "ink": "#111827",
+    "accent": "#4338CA",
+    "accent_soft": "#E0E7FF",
+    "secondary": "#0D9488"
+  }
+}

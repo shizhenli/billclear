@@ -1,0 +1,16 @@
+{
+  "name": "billclear",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BillClear — modern calculators and offline spreadsheets for freelancers and small service businesses issuing invoices.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0"
+  }
+}
